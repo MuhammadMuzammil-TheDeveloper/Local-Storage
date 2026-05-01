@@ -4,7 +4,6 @@ function saveName(){
     localStorage.setItem("userName",userName);
     alert("Name Save")
 }
-
 function showName(){
     // let nameHeading = document.getElementById("nameHeading").innerText;
     const showName = localStorage.getItem("userName")
